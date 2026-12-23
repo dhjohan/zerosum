@@ -1,0 +1,40 @@
+# --- Secrets & local environment -------------------------------------------------
+.env
+.env.*
+!.env.example
+
+# Local agent / MCP configs (may contain tokens)
+.claude/
+.mcp.json
+.aider*
+
+# --- IDE ---
+.idea/
+.vscode/
+*.iml
+*.swp
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Go / build outputs ---
+bin/
+dist/
+*.exe
+*.test
+*.out
+coverage.html
+*.prof
+
+# --- Logs ---
+*.log
+
+# --- Local databases / dumps ---
+data/
+*.sql.gz
+*.dump
+
+# --- Dependency vendoring (we never vendor; modules + go.sum are the lockfile) ---
+vendor/

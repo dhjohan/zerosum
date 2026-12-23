@@ -1,0 +1,25 @@
+# Dependabot keeps dependencies and actions current. The weekly cadence is our
+# de-facto cooldown: updates land at most once per week, grouped into one PR
+# per ecosystem. Dependabot has no native cooldown/min-age setting; if stronger
+# cooldown is ever required, switch to Renovate.
+version: 2
+updates:
+  - package-ecosystem: "gomod"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 5
+    groups:
+      gomod:
+        patterns: ["*"]
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 5
+    groups:
+      actions:
+        patterns: ["*"]

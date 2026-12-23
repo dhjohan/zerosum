@@ -1,0 +1,10 @@
+# Local secret scanning before commits (optional but recommended).
+# Install: pip install pre-commit && pre-commit install
+# CI enforces the same check regardless of local hooks, so skipping this
+# locally never lets a secret through.
+# rev is pinned to the v8.30.1 commit SHA (83d9cd684c87d95d656c1458ef04895a7f1cbd8e).
+repos:
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: 83d9cd684c87d95d656c1458ef04895a7f1cbd8e # v8.30.1
+    hooks:
+      - id: gitleaks
